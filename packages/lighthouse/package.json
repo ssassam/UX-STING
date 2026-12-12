@@ -21,7 +21,7 @@
     "typecheck": "tsc -p tsconfig.build.json --noEmit"
   },
   "dependencies": {
-    "lighthouse": "^13.0.0",
+    "lighthouse": "^13.7.0",
     "chrome-launcher": "^1.0.0"
   },
   "devDependencies": {

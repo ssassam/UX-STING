@@ -21,7 +21,7 @@
     "typecheck": "tsc -p tsconfig.build.json --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "zod": "^4.6.6",
     "@ux-sting/themes": "workspace:^",
     "@ux-sting/tokens": "workspace:^",
